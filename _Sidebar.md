@@ -1,8 +1,10 @@
 **💰 Mis Finanzas**
-- [[Inicio|Home]]
+1. [[Información General|Home]]
+2. [[Diagramas]]
+3. [[Historias de Usuario]]
+
+**Más**
 - [[Arquitectura]]
-- [[Diagramas]]
-- [[Historias de Usuario]]
 - [[Patrones de Diseño]]
 - [[API REST]]
 - [[Despliegue en AWS]]
