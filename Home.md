@@ -112,6 +112,8 @@ Cómo está **organizado el código** de la API Java (`misfinanzas-api/`, Java 1
 
 ## 3. Historias de Usuario
 
+16 historias con **Como / Quiero / Para**, criterios de aceptación, **validación INVEST** y **Gherkin**.
+
 | ID | Historia | Issue |
 |---|---|---|
 | HU-01 | Registro e Inicio de Sesión Seguro | [#1](https://github.com/Andres523-star/Dise-o-de-Software-app-de-Finanza-/issues/1) |
@@ -130,5 +132,3 @@ Cómo está **organizado el código** de la API Java (`misfinanzas-api/`, Java 1
 | HU-14 | Centro de Notificaciones y Alertas | [#14](https://github.com/Andres523-star/Dise-o-de-Software-app-de-Finanza-/issues/14) |
 | HU-15 | Exportar e Importar mis Datos | [#15](https://github.com/Andres523-star/Dise-o-de-Software-app-de-Finanza-/issues/15) |
 | HU-16 | Cambio de Idioma | [#16](https://github.com/Andres523-star/Dise-o-de-Software-app-de-Finanza-/issues/16) |
-
-Versión con validación **INVEST** y criterios en **Gherkin**: [Historias de Usuario (INVEST + Gherkin)](https://github.com/Andres523-star/Dise-o-de-Software-app-de-Finanza-/wiki/Historias-de-Usuario) · archivos en [`docs/historias/`](https://github.com/Andres523-star/Dise-o-de-Software-app-de-Finanza-/tree/main/docs/historias).
